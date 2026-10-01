@@ -1,44 +1,45 @@
-name: Fehler melden
-description: Report a problem in Deutsch, Русский or English.
+name: "Bug report · English"
+description: "Report a reproducible problem."
 title: "[Bug] "
-labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: |
-        Schreibe auf Deutsch, Russisch oder Englisch. Entferne private Pfade,
-        Dateinamen und Kontodaten aus Texten und Screenshots.
+      value: "Do not include passwords, tokens, session files, private paths or personal data. Use synthetic examples and redact screenshots."
   - type: input
     id: version
     attributes:
-      label: Programmversion
+      label: "Application version"
       placeholder: "5.2.0-preview.7"
     validations:
       required: true
   - type: input
-    id: windows
+    id: system
     attributes:
-      label: Windows-Version und Systemtyp
-      placeholder: "Windows 11, x64"
+      label: "Operating system and hardware"
+      placeholder: "Windows · x64"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Schritte und beobachtetes Ergebnis
-      description: Welche Schritte führen zum Problem und was ist passiert?
+      label: "Steps to reproduce"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Erwartetes Ergebnis
+      label: "Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Weitere Angaben
-      description: Fehlermeldung oder Screenshot nach dem Entfernen privater Informationen.
+      label: "Sanitized error message or screenshot"
     validations:
       required: false
